@@ -1,0 +1,1 @@
+# kirana_inventory_angular
